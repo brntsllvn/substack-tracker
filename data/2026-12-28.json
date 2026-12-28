@@ -1,0 +1,1807 @@
+{
+  "date": "2026-12-28",
+  "rising": [
+    {
+      "rank": 1,
+      "name": "Big Cycle Investing",
+      "subdomain": "namzes",
+      "url": "https://namzes.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Gsik!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbd24110-83ee-4494-84a1-27e82d73f36e_1280x1280.png",
+      "author": "Namzes",
+      "pub_id": 1319453
+    },
+    {
+      "rank": 2,
+      "name": "Cassandra Unchained",
+      "subdomain": "michaeljburry",
+      "url": "https://michaeljburry.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!hC-Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0beaefd5-8b46-429b-abff-62473603a0c9_770x770.png",
+      "author": "Michael Burry",
+      "pub_id": 6819723
+    },
+    {
+      "rank": 3,
+      "name": "DVB's Substack",
+      "subdomain": "deepvaluebagger",
+      "url": "https://deepvaluebagger.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!aTlM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44848362-2272-4af3-91b7-2bbe46187d4f_200x200.png",
+      "author": "DVB",
+      "pub_id": 8890698
+    },
+    {
+      "rank": 4,
+      "name": "QTR’s Fringe Finance",
+      "subdomain": "quoththeraven",
+      "url": "https://www.qtrsfringefinance.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!TMEq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbaaf451a-c7e9-4e2b-9de6-e99917bcfdf2_330x330.png",
+      "author": "Quoth the Raven",
+      "pub_id": 411546
+    },
+    {
+      "rank": 5,
+      "name": "Rob Carrick's Substack",
+      "subdomain": "robcarrickpf",
+      "url": "https://robcarrickpf.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!oHNl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01b89d23-4871-4ced-b415-5cd1673a5b94_869x869.png",
+      "author": "Rob Carrick",
+      "pub_id": 5900867
+    },
+    {
+      "rank": 6,
+      "name": "The Lens",
+      "subdomain": "stephaniekelton",
+      "url": "https://stephaniekelton.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!jq_N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb41764b-5034-4fe2-9f43-443b78925d24_700x700.png",
+      "author": "Stephanie Kelton",
+      "pub_id": 423556
+    },
+    {
+      "rank": 7,
+      "name": "Aurelion Research",
+      "subdomain": "aurelionresearch",
+      "url": "https://read.aurelionresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!pM3J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e7eb235-ed7c-4ae2-ba12-41a2b5aa8d2b_1280x1280.png",
+      "author": "Aurelion Research",
+      "pub_id": 5655476
+    },
+    {
+      "rank": 8,
+      "name": "Market Forecasts and Trade Plans",
+      "subdomain": "holeyprofitnewsletter",
+      "url": "https://holeyprofitnewsletter.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!mBHW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc9b607c-847a-4eab-a6af-7bec2ff52df8_400x400.jpeg",
+      "author": "HoleyProfit",
+      "pub_id": 927360
+    },
+    {
+      "rank": 9,
+      "name": "The CRE Report",
+      "subdomain": "thecrereport",
+      "url": "https://thecrereport.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!qs7x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0dbb5d5e-3fab-4270-8fb7-24a0f5d7862d_600x600.png",
+      "author": "The CRE Report",
+      "pub_id": 8448675
+    },
+    {
+      "rank": 10,
+      "name": "SixSigmaResearch",
+      "subdomain": "sixsigmacapital",
+      "url": "https://sixsigmaresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!K-RX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00bb594f-a83b-4225-8f29-96ec7f03e283_213x213.png",
+      "author": "SixSigmaCapital",
+      "pub_id": 5043143
+    },
+    {
+      "rank": 11,
+      "name": "Bison Insights",
+      "subdomain": "bisoninvest",
+      "url": "https://www.bisoninsights.info",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!GAfZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd155fe79-c1b3-40fa-9ee5-76af5e08fcd7_332x332.png",
+      "author": "Josh Young",
+      "pub_id": 1245982
+    },
+    {
+      "rank": 12,
+      "name": "Ashna Dhuper",
+      "subdomain": "ashnawrites",
+      "url": "https://ashnawrites.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!OEuY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F263a43d0-af9a-4d09-97d3-9e8f80ea978f_1254x1254.png",
+      "author": "Ashna Dhuper",
+      "pub_id": 7121452
+    },
+    {
+      "rank": 13,
+      "name": "The DeCarley Perspective",
+      "subdomain": "decarleytrading",
+      "url": "https://decarleytrading.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!-UDs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e939ecc-f7a0-4545-b116-bb953bd4ed3d_1024x1024.png",
+      "author": "The DeCarley Perspective",
+      "pub_id": 1512121
+    },
+    {
+      "rank": 14,
+      "name": "Ecoinometrics",
+      "subdomain": "ecoinometrics",
+      "url": "https://ecoinometrics.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!mnce!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fafcaad94-b625-4207-8b2d-7e34d16d935e_231x231.png",
+      "author": "Ecoinometrics",
+      "pub_id": 29158
+    },
+    {
+      "rank": 15,
+      "name": "The Quant Stack",
+      "subdomain": "quantarb",
+      "url": "https://www.algos.org",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!1nam!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d11d4ff-8ca9-48a4-b1d4-9d7cd609f7b2_391x391.png",
+      "author": "Quant Arb",
+      "pub_id": 1392884
+    },
+    {
+      "rank": 16,
+      "name": "Henrik Zeberg",
+      "subdomain": "henrikzeberg",
+      "url": "https://henrikzeberg.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!hCYe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F683e2c13-f71d-4996-89d1-bd1847524536_1224x1224.jpeg",
+      "author": "",
+      "pub_id": 3884317
+    },
+    {
+      "rank": 17,
+      "name": "El Yonki de los mercados",
+      "subdomain": "elyonkidelosmercados",
+      "url": "https://elyonkidelosmercados.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!njvv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F873141b6-8cad-4f72-b20d-217705c6ab85_600x600.png",
+      "author": "El Yonki de los mercados",
+      "pub_id": 4725016
+    },
+    {
+      "rank": 18,
+      "name": "Street Alpha",
+      "subdomain": "streetalpha",
+      "url": "https://streetalpha.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!u0mB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1dc41e2-be6c-4a40-9024-b833524633f9_1280x1280.png",
+      "author": "Street αlpha",
+      "pub_id": 8347986
+    },
+    {
+      "rank": 19,
+      "name": "Across The Spread",
+      "subdomain": "westonnakamura",
+      "url": "https://www.acrossthespread.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!qphy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9f8cf9a-2ef1-417b-94f5-4645a39784f4_1280x1280.png",
+      "author": "Weston Nakamura",
+      "pub_id": 1144794
+    },
+    {
+      "rank": 20,
+      "name": "Pod Street Week",
+      "subdomain": "podcastweek",
+      "url": "https://podcastweek.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!6MwP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5dd3720-2e59-4d32-bc5f-f6f8f7361283_1280x1280.png",
+      "author": "",
+      "pub_id": 8578610
+    },
+    {
+      "rank": 21,
+      "name": "Hot Girls Save Money",
+      "subdomain": "hotgirlssavemoney",
+      "url": "https://hotgirlssavemoney.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!C0yH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a318585-e75c-4a29-8d6f-8dabfcc321d1_1200x1200.png",
+      "author": "",
+      "pub_id": 3392551
+    },
+    {
+      "rank": 22,
+      "name": "Burak Finance",
+      "subdomain": "burakfinance",
+      "url": "https://burakfinance.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!UZBi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35d746a4-3f8a-4a51-90f3-2105e334d3e2_400x400.png",
+      "author": "Burak Finance",
+      "pub_id": 9195935
+    },
+    {
+      "rank": 23,
+      "name": "Claude For Everyone",
+      "subdomain": "claudeforeveryone",
+      "url": "https://claudeforeveryone.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!imzS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51e9bd8f-607e-4d3f-97c5-f4e4bf82d1f3_1024x1024.png",
+      "author": "Claude For Everyone",
+      "pub_id": 12750235
+    },
+    {
+      "rank": 24,
+      "name": "The Other Hand",
+      "subdomain": "cjpeconomics",
+      "url": "https://cjpeconomics.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!cb_Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F7b8b1ff2-fbc4-4de1-9511-848cdf4adbb1_1280x1280.png",
+      "author": "Jim Power & Chris Johns",
+      "pub_id": 289941
+    },
+    {
+      "rank": 25,
+      "name": "TMT Breakout",
+      "subdomain": "tmtbreakout",
+      "url": "https://www.tmtbreakout.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!_Wr5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb0c4c0a-ec9c-40a4-8a89-327874e13c5e_617x617.png",
+      "author": "TMT Breakout",
+      "pub_id": 1899793
+    },
+    {
+      "rank": 26,
+      "name": "The Few Bets That Matter",
+      "subdomain": "wealthyreadings",
+      "url": "https://www.wealthyreadings.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!ZqOK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F528f8daf-aaf2-473e-9a39-fb2859492c8c_1024x1024.png",
+      "author": "",
+      "pub_id": 2594794
+    },
+    {
+      "rank": 27,
+      "name": "Macro Charts",
+      "subdomain": "macrocharts",
+      "url": "https://www.macrocharts.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!uoAV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F023e929b-4491-4b82-bfea-654cbea48d4a_454x454.png",
+      "author": "Macro Charts",
+      "pub_id": 2363013
+    },
+    {
+      "rank": 28,
+      "name": "The Patala Portfolio",
+      "subdomain": "patalaportfolio",
+      "url": "https://www.patalaportfolio.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!kqt3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e600e4b-f822-4201-affe-1e64df840231_1254x1254.png",
+      "author": "The Patala Portfolio",
+      "pub_id": 9553344
+    },
+    {
+      "rank": 29,
+      "name": "The Prof Investor",
+      "subdomain": "theprofinvestor",
+      "url": "https://theprofinvestor.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!CphO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d07febf-129d-4f09-a70f-8aa01b994df2_630x630.png",
+      "author": "The Prof Investor",
+      "pub_id": 1207615
+    },
+    {
+      "rank": 30,
+      "name": "ALZoubeir",
+      "subdomain": "alzoubeir",
+      "url": "https://alzoubeir.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!B1ci!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffde02a61-22b5-4766-a10b-576a67353a22_512x512.png",
+      "author": "ALZoubeir",
+      "pub_id": 12600203
+    },
+    {
+      "rank": 31,
+      "name": "Pagalvė ateičiai - asmeniniai finansai ir investicijos",
+      "subdomain": "pagalveateiciai",
+      "url": "https://pagalveateiciai.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!ezMr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ee05d46-02ca-4b32-8108-058b2aa0d339_448x448.png",
+      "author": "Pagalvės finansai",
+      "pub_id": 3440502
+    },
+    {
+      "rank": 32,
+      "name": "Intern Pierre",
+      "subdomain": "internpierre",
+      "url": "https://internpierre.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!tEY4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77933b9b-b624-4650-b931-44eb37240ae8_256x256.png",
+      "author": "Intern Pierre",
+      "pub_id": 2488479
+    },
+    {
+      "rank": 33,
+      "name": "Quant Enthusiasts",
+      "subdomain": "youngandcalculated",
+      "url": "https://youngandcalculated.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!3_Hh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20ce3a3e-2f2f-41d6-960c-e0dfd28e4830_1280x1280.png",
+      "author": "Quant Enthusiasts",
+      "pub_id": 4607221
+    },
+    {
+      "rank": 34,
+      "name": "Frugal Chic®",
+      "subdomain": "miamcgrath",
+      "url": "https://www.frugalchic.co.uk",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!yrOS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9bb4df38-1028-4334-b51f-3e846632396b_600x600.png",
+      "author": "Mia McGrath | Frugal Chic®",
+      "pub_id": 6013574
+    },
+    {
+      "rank": 35,
+      "name": "Value Add by Investopedia",
+      "subdomain": "investopedia",
+      "url": "https://investopedia.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!FPTH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae903e06-6907-43e3-8d3f-8ad26496efc7_266x266.png",
+      "author": "",
+      "pub_id": 10445416
+    },
+    {
+      "rank": 36,
+      "name": "Juan Haro",
+      "subdomain": "juanharolostrucosdelosricos",
+      "url": "https://juanharolostrucosdelosricos.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!xLYY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfd64664-2d71-4cdd-9c0f-1b45e1234879_1080x1080.png",
+      "author": "Juan Haro",
+      "pub_id": 4280832
+    },
+    {
+      "rank": 37,
+      "name": "VertoxQuant",
+      "subdomain": "vertox",
+      "url": "https://www.vertoxquant.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!ufaQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5fb77b39-424b-4665-b2a7-7db519ff9e11_128x128.png",
+      "author": "Vertox",
+      "pub_id": 1726874
+    },
+    {
+      "rank": 38,
+      "name": "Más Allá del PER",
+      "subdomain": "masalladelper",
+      "url": "https://masalladelper.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!g_hj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c413dab-6767-47f3-a858-1f1fc90c5a99_1254x1254.png",
+      "author": "Más Allá del PER",
+      "pub_id": 5695082
+    },
+    {
+      "rank": 39,
+      "name": "Calvin Blissett",
+      "subdomain": "nobrainerresearch",
+      "url": "https://nobrainerresearch.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!g1rG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22a2dc4f-ca5d-49a7-840e-9a28739f7a6d_1224x1224.png",
+      "author": "Calvin Blissett",
+      "pub_id": 6199172
+    },
+    {
+      "rank": 40,
+      "name": "M. V. Cunha's Substack",
+      "subdomain": "mvcinvesting",
+      "url": "https://mvcinvesting.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!3NTg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfc288ca-6199-4228-b269-0ef1fba70f52_383x383.png",
+      "author": "M. V. Cunha",
+      "pub_id": 2098460
+    },
+    {
+      "rank": 41,
+      "name": "AlmostMongolian",
+      "subdomain": "almostmongolian",
+      "url": "https://www.almostmongolian.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!pdCs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17bd1959-82b9-4cc0-8554-9d5877347dd1_768x768.png",
+      "author": "AlmostMongolian",
+      "pub_id": 1321851
+    },
+    {
+      "rank": 42,
+      "name": "arvy Macro Cycles",
+      "subdomain": "arvymacrocycles",
+      "url": "https://arvymacrocycles.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!VFEZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b3a7aa6-45e4-4df0-a5ee-2253537c2954_480x480.png",
+      "author": "",
+      "pub_id": 11551491
+    },
+    {
+      "rank": 43,
+      "name": "ShareIdeas.uk",
+      "subdomain": "paulypilot",
+      "url": "https://paulypilot.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!2Wf-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa38ac5d4-c5c9-46d5-b566-151b7abb8ace_568x568.png",
+      "author": "Small/Mid Caps with Paul Scott",
+      "pub_id": 3010627
+    },
+    {
+      "rank": 44,
+      "name": "Me and the Money Printer",
+      "subdomain": "themoneyprinter",
+      "url": "https://themoneyprinter.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!8W15!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f46049d-0561-4491-b90a-16a2c08012c4_1024x1024.png",
+      "author": "Garrett Baldwin",
+      "pub_id": 1634542
+    },
+    {
+      "rank": 45,
+      "name": "The Fringe Finance Report",
+      "subdomain": "ffus",
+      "url": "https://ffus.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!oq_d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0188022-3f47-495c-801c-8c3798eeb2c7_1200x1200.png",
+      "author": "The Fringe Finance Report",
+      "pub_id": 2232263
+    },
+    {
+      "rank": 46,
+      "name": "Reminiscences of a Shrub Operator",
+      "subdomain": "shrubbery",
+      "url": "https://www.shrubstack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!9Tpa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ed31810-4eae-42d4-bee0-92fc59ef1116_1280x1280.png",
+      "author": "Le Shrub",
+      "pub_id": 1476543
+    },
+    {
+      "rank": 47,
+      "name": "The Unicus Investor",
+      "subdomain": "contrarianunicus",
+      "url": "https://contrarianunicus.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!A_yp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6c62b5b-13bf-42ab-8717-8e7243a06ccf_607x607.png",
+      "author": "Unicus Research",
+      "pub_id": 948977
+    },
+    {
+      "rank": 48,
+      "name": "The Credit Strategist",
+      "subdomain": "thecreditstrategist",
+      "url": "https://www.thecreditstrategist.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!-Gik!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa61bbf55-4ba6-4377-833f-5ccbe2b015cb_540x540.png",
+      "author": "The Credit Strategist",
+      "pub_id": 511995
+    },
+    {
+      "rank": 49,
+      "name": "Capitalist Exploits",
+      "subdomain": "capitalistexploits",
+      "url": "https://substack.capitalistexploits.at",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!FMcw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc76168ac-4f43-4ca0-995a-644497e0ebff_952x952.png",
+      "author": "Capitalist Exploits",
+      "pub_id": 3809890
+    },
+    {
+      "rank": 50,
+      "name": "Heavy Moat Investments",
+      "subdomain": "heavymoatinvestments",
+      "url": "https://heavymoatinvestments.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!oOon!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd39554cc-b745-4065-8712-e6b75a2148c3_420x420.png",
+      "author": "Heavy Moat Investments",
+      "pub_id": 978148
+    },
+    {
+      "rank": 51,
+      "name": "Prometheus Research",
+      "subdomain": "prometheusresearch",
+      "url": "https://www.prometheus-macro.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!qmcQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa02f9e91-4feb-4772-bfdd-6748b9519fa0_400x400.png",
+      "author": "Prometheus Research",
+      "pub_id": 238840
+    },
+    {
+      "rank": 52,
+      "name": "Financial 6-Pack",
+      "subdomain": "financial6pack",
+      "url": "https://financial6pack.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!YeVE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b0bb3cc-5103-4a53-bc9f-0006e656fcc0_500x500.png",
+      "author": "Dr. Toghrul Aliyev",
+      "pub_id": 3097184
+    },
+    {
+      "rank": 53,
+      "name": "Ten Dollar Latte",
+      "subdomain": "tendollarlatte",
+      "url": "https://tendollarlatte.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!sZxL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa84be005-b6b8-4b37-804d-60c9cca97ece_1280x1280.png",
+      "author": "Maria DeVoto",
+      "pub_id": 2284481
+    },
+    {
+      "rank": 54,
+      "name": "Asymmetrical Bets",
+      "subdomain": "asymmetricalbets",
+      "url": "https://asymmetricalbets.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!shkI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4282a4b-8c87-4e1c-ac6d-8be6c9d18805_1280x1280.png",
+      "author": "Asymmetrical Bets",
+      "pub_id": 8066950
+    },
+    {
+      "rank": 55,
+      "name": "Growth Curve Investing",
+      "subdomain": "austin",
+      "url": "https://austin.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!zJ76!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F13c48d39-1294-4c88-85de-f980a0376c6c_600x600.png",
+      "author": "Austin Lieberman",
+      "pub_id": 1587
+    },
+    {
+      "rank": 56,
+      "name": "CalculatedRisk Newsletter",
+      "subdomain": "calculatedrisk",
+      "url": "https://calculatedrisk.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!2GwJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F53ed447e-e84b-4a83-b62a-a8fcf5826cc3_184x184.png",
+      "author": "CalculatedRisk by Bill McBride",
+      "pub_id": 443155
+    },
+    {
+      "rank": 57,
+      "name": "SDK Intelligent Investing",
+      "subdomain": "sdkinvesting",
+      "url": "https://sdkinvesting.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!95es!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc91c2ae3-0742-4050-93a6-3fd8c9672055_1254x1254.png",
+      "author": "S. D. Khan, MD, MACG",
+      "pub_id": 12433539
+    },
+    {
+      "rank": 58,
+      "name": "The Option Strategist Substack",
+      "subdomain": "optionstrategist",
+      "url": "https://optionstrategist.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!SH1g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F746c532c-cd97-4600-9f2a-ae142c3d73f6_500x500.png",
+      "author": "Lawrence G. McMillan",
+      "pub_id": 3783962
+    },
+    {
+      "rank": 59,
+      "name": "Fs I Give - BowTiedF'er's Financial Advice (And Other Rants)",
+      "subdomain": "effsigive",
+      "url": "https://effsigive.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Q3cR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2c72ba47-3d4e-49f8-a75b-68d56bf30dc2_1080x1080.png",
+      "author": "BowTiedF'er",
+      "pub_id": 376737
+    },
+    {
+      "rank": 60,
+      "name": "Stock Mom",
+      "subdomain": "stockmom",
+      "url": "https://stockmom.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Ufja!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa50da5a5-8547-4853-ab98-9a146b8ecb1e_1971x2017.jpeg",
+      "author": "Stock Mom",
+      "pub_id": 11482301
+    },
+    {
+      "rank": 61,
+      "name": "Ms Izzy Trades",
+      "subdomain": "msizzytrades",
+      "url": "https://msizzytrades.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!2F8n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38d6b866-e17e-48c7-b61c-4cbf41a4b56d_399x399.jpeg",
+      "author": "Izzy",
+      "pub_id": 2265378
+    },
+    {
+      "rank": 62,
+      "name": "Asian Century Stocks",
+      "subdomain": "fritz",
+      "url": "https://www.asiancenturystocks.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!P0pJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F478bcfa3-5c24-4bd8-8e15-6847f5a70b12_291x291.png",
+      "author": "",
+      "pub_id": 91354
+    },
+    {
+      "rank": 63,
+      "name": "Henrique Wealth Academy",
+      "subdomain": "henriquecentieiro",
+      "url": "https://henriquecentieiro.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!EX4Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F0acddd54-9b82-4ba9-91d1-4f239748046e_1280x1280.png",
+      "author": "Henrique Centieiro",
+      "pub_id": 1251590
+    },
+    {
+      "rank": 64,
+      "name": "Ian’s Insider Corner",
+      "subdomain": "ianbezek",
+      "url": "https://ianbezek.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!8CWm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20cd2ec2-816d-498f-bd74-caf278539e09_3072x3072.jpeg",
+      "author": "Ian Bezek",
+      "pub_id": 1012387
+    },
+    {
+      "rank": 65,
+      "name": "Nathan’s Trading Journal",
+      "subdomain": "nathanbancroft",
+      "url": "https://nathanbancroft.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Ga61!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F271f5ff7-2a91-4918-8911-a3671b66f358_144x144.png",
+      "author": "Nathan Bancroft",
+      "pub_id": 2508277
+    },
+    {
+      "rank": 66,
+      "name": "The Boring Investor",
+      "subdomain": "boringinvest",
+      "url": "https://boringinvest.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!SFWh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6507f624-090e-458d-a22f-49be78bbc5ff_842x842.png",
+      "author": "The Boring Investor",
+      "pub_id": 8762628
+    },
+    {
+      "rank": 67,
+      "name": "The Dark Side Of The Boom",
+      "subdomain": "thedarksideoftheboom",
+      "url": "https://thedarksideoftheboom.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!HWRq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff32b63a0-1d11-4fd2-a659-5201e42be5b6_408x408.png",
+      "author": "Stephen Innes 🇨🇦 🇹🇭",
+      "pub_id": 1305831
+    },
+    {
+      "rank": 68,
+      "name": "Aleksandr Lukjanov",
+      "subdomain": "aleksandrlukjanov",
+      "url": "https://aleksandrlukjanov.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!W7VL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faacb0ddd-d33d-4f51-9261-104fa498df59_1280x1280.png",
+      "author": "Aleksandr Lukjanov",
+      "pub_id": 7076425
+    },
+    {
+      "rank": 69,
+      "name": "Guardian Research",
+      "subdomain": "guardianresearch",
+      "url": "https://guardianresearch.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!3F7N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffe94a89-5436-4ae9-9812-8ca33b9cc686_1024x1024.png",
+      "author": "Guardian Research",
+      "pub_id": 607710
+    },
+    {
+      "rank": 70,
+      "name": "TH Investing Substack",
+      "subdomain": "tacticzhazel",
+      "url": "https://tacticzhazel.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!xOEy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d7e7993-6e80-4c37-ba8a-6e42e177eecf_1024x1024.png",
+      "author": "TH Investing",
+      "pub_id": 5569744
+    },
+    {
+      "rank": 71,
+      "name": "Brinker Advisor",
+      "subdomain": "brinker",
+      "url": "https://www.brinkeradvisor.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!XtDc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d875ec4-d087-4381-964c-e27a2c770610_331x331.png",
+      "author": "Bob Brinker",
+      "pub_id": 25992
+    },
+    {
+      "rank": 72,
+      "name": "Waves and Positions",
+      "subdomain": "wavesandpositions",
+      "url": "https://wavesandpositions.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!BIyi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F756a05a0-3d0d-4e49-a9db-9665b66eff97_1280x1280.png",
+      "author": "Rolf Kvalvik",
+      "pub_id": 5069769
+    },
+    {
+      "rank": 73,
+      "name": "Benny & The Squirrel",
+      "subdomain": "bennyandthesquirrel",
+      "url": "https://www.bennysquirrel.tv",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!MrdK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e60f9fd-29c8-49e3-9a4d-0f68af595437_1024x1024.png",
+      "author": "Benny and the Squirrel",
+      "pub_id": 6158579
+    },
+    {
+      "rank": 74,
+      "name": "Britain Weekly",
+      "subdomain": "britainweekly",
+      "url": "https://britainweekly.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!DNrv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad9a4244-74f7-4a3f-a4ae-9f7c9e254947_1254x1254.png",
+      "author": "Britain Weekly",
+      "pub_id": 12999626
+    },
+    {
+      "rank": 75,
+      "name": "TradersPro",
+      "subdomain": "traderspro",
+      "url": "https://traderspro.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!IMbK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44665f23-174f-4f4e-a33d-999454500680_800x800.png",
+      "author": "",
+      "pub_id": 3490460
+    },
+    {
+      "rank": 76,
+      "name": "Lundy's Trading PIT",
+      "subdomain": "futurestruth",
+      "url": "https://futurestruth.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!_XFI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cd12e56-8b8d-4363-b2f1-4b9da64d8906_292x292.png",
+      "author": "Lundy (Lundy's Trading Pit)",
+      "pub_id": 1920448
+    },
+    {
+      "rank": 77,
+      "name": "Revelation 13:17 CBDC Watch",
+      "subdomain": "revelation1317cbdcwatch",
+      "url": "https://revelation1317cbdcwatch.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!kqgh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa633d2da-4d07-4b6b-aa28-e17188c65c3a_224x224.png",
+      "author": "Eva J Tompkins, Esq.",
+      "pub_id": 1609927
+    },
+    {
+      "rank": 78,
+      "name": "The Rates of Wrath",
+      "subdomain": "theratesofwrath",
+      "url": "https://theratesofwrath.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!l3md!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3269cb5-6b21-4105-9759-0e607c50b505_1024x1024.png",
+      "author": "J.C. Hallman",
+      "pub_id": 10896634
+    },
+    {
+      "rank": 79,
+      "name": "FUNDA",
+      "subdomain": "fundaai",
+      "url": "https://fundaai.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Io5O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6aff5125-5b71-482d-85cc-36cf88128a1b_500x500.png",
+      "author": "FUNDA",
+      "pub_id": 3281011
+    },
+    {
+      "rank": 80,
+      "name": "A Retail Trader's Repository",
+      "subdomain": "retailtradersrepository",
+      "url": "https://retailtradersrepository.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!uYsJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5cb6dc33-906a-464f-9357-8e42e1afe8aa_1280x1280.png",
+      "author": "F4VS",
+      "pub_id": 1829583
+    },
+    {
+      "rank": 81,
+      "name": "Wealthmatica's Substack",
+      "subdomain": "wealthmatica",
+      "url": "https://wealthmatica.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!7WjT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F094f6a0e-f5b2-4c1b-a0e0-a9b85690dfa6_373x373.png",
+      "author": "Wealthmatica",
+      "pub_id": 7089071
+    },
+    {
+      "rank": 82,
+      "name": "Schachter’s Eye on Energy",
+      "subdomain": "josefschachter",
+      "url": "https://josefschachter.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!x8V1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21cb1122-2339-415d-96b9-b162cb2db891_256x256.png",
+      "author": "Josef Schachter",
+      "pub_id": 5039630
+    },
+    {
+      "rank": 83,
+      "name": "Capital Recap",
+      "subdomain": "capitalrecap",
+      "url": "https://capitalrecap.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!1abg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b263fea-ecba-45a3-a5f8-37f6601fb530_1280x1280.png",
+      "author": "Jared",
+      "pub_id": 7073660
+    },
+    {
+      "rank": 84,
+      "name": "InversiónFácil",
+      "subdomain": "inversionfacil",
+      "url": "https://inversionfacil.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!M3YI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbccfe1d5-fb44-4fc7-8430-d003b4ed4db6_400x400.png",
+      "author": "InversiónFácil",
+      "pub_id": 3157550
+    },
+    {
+      "rank": 85,
+      "name": "Chart Edge",
+      "subdomain": "vsalledechou",
+      "url": "https://vsalledechou.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!q4kq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8be6a7d3-2548-4e01-8ab2-13c1f7e215fa_394x394.png",
+      "author": "Valérie Sallé de Chou",
+      "pub_id": 7385224
+    },
+    {
+      "rank": 86,
+      "name": "Docteurs Autonomes",
+      "subdomain": "docteursautonomes",
+      "url": "https://docteursautonomes.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!uOps!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b8dce13-4542-40c1-94e1-6e7f8d64d50b_1024x1022.jpeg",
+      "author": "Docteurs Autonomes",
+      "pub_id": 6759367
+    },
+    {
+      "rank": 87,
+      "name": "Outsiders' Corner",
+      "subdomain": "outsiderscorner",
+      "url": "https://www.outsiderscorner.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!r6oJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23245567-df3a-4d11-91a1-027d4c6c6701_1024x1024.png",
+      "author": "Ole",
+      "pub_id": 2060745
+    },
+    {
+      "rank": 88,
+      "name": "The Market House ",
+      "subdomain": "themarkethouse",
+      "url": "https://themarkethouse.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!0-xA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f8fd140-b518-458f-b720-2ae960921a3a_600x600.png",
+      "author": "Maggie Lake",
+      "pub_id": 2996332
+    },
+    {
+      "rank": 89,
+      "name": "Buyback Capital",
+      "subdomain": "buybackcapital",
+      "url": "https://buybackcapital.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!6uqj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d6ef3de-27f9-41b1-905e-c559c8dceacc_400x400.png",
+      "author": "Forbes Jamieson",
+      "pub_id": 1315477
+    },
+    {
+      "rank": 90,
+      "name": "LobWedge Research",
+      "subdomain": "lobwedge",
+      "url": "https://www.lobwedgeresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!_R9q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff23e22e7-d9f5-4f53-bdbe-e1990fb5992f_1024x1024.png",
+      "author": "LW",
+      "pub_id": 2771847
+    },
+    {
+      "rank": 91,
+      "name": "Tom Talks Taxes",
+      "subdomain": "gtax",
+      "url": "https://www.tomtalkstaxes.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!P1XE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe829e02b-0dc3-4898-a996-3e9412e2eafc_256x256.png",
+      "author": "Thomas A. Gorczynski",
+      "pub_id": 217310
+    },
+    {
+      "rank": 92,
+      "name": "Horizon by Funda",
+      "subdomain": "fundahorizon",
+      "url": "https://fundahorizon.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!IuBv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3a3d984-abc1-43b4-b7c7-6b42c940ecfb_1024x1024.png",
+      "author": "",
+      "pub_id": 12479884
+    },
+    {
+      "rank": 93,
+      "name": "Mining Charts",
+      "subdomain": "miningcharts",
+      "url": "https://miningcharts.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!wfbH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F281e9a05-3d57-49ea-957f-1e109ab76343_1536x1536.png",
+      "author": "Mining Charts",
+      "pub_id": 692744
+    },
+    {
+      "rank": 94,
+      "name": "John Galt",
+      "subdomain": "johngalt88",
+      "url": "https://johngalt88.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!5OuW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F726eb51d-0b0c-4af1-8b7e-a70cc074d718_1254x1254.png",
+      "author": "John Galt",
+      "pub_id": 6063318
+    },
+    {
+      "rank": 95,
+      "name": "KeineAnlageberatung",
+      "subdomain": "keineanlageberatung",
+      "url": "https://www.keineanlageberatung.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Gq77!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1865291b-1d78-41b7-96e5-a95c43bf74c0_1016x1016.png",
+      "author": "Bruno Kreidler",
+      "pub_id": 1891370
+    },
+    {
+      "rank": 96,
+      "name": "Market Intelligence by Carbie.x",
+      "subdomain": "carbiex",
+      "url": "https://carbiex.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!hdG4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fca6e44-40d7-44fe-b926-828d9ffa3362_1024x1024.png",
+      "author": "Carbie.x - market intelligence",
+      "pub_id": 5711925
+    },
+    {
+      "rank": 97,
+      "name": "Solstice Finance",
+      "subdomain": "solsticefinance",
+      "url": "https://solsticefinance.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!CUBk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7a53132-25c3-4c44-8365-9b0314af0ac9_842x842.png",
+      "author": "Solstice Finance",
+      "pub_id": 8769786
+    },
+    {
+      "rank": 98,
+      "name": "KASM Capital",
+      "subdomain": "kasmcapital",
+      "url": "https://kasmcapital.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!SyYs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f1d8391-3e59-43b0-850c-25706cbd5bfa_400x400.jpeg",
+      "author": "KASM Capital",
+      "pub_id": 5878442
+    },
+    {
+      "rank": 99,
+      "name": "GROUNDWORK",
+      "subdomain": "earnestsweat",
+      "url": "https://www.doinggroundwork.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Y7pL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79d4041e-be68-4aec-864a-5b054429824e_1196x1196.png",
+      "author": "",
+      "pub_id": 4820388
+    },
+    {
+      "rank": 100,
+      "name": "David Mozart",
+      "subdomain": "davidmozart",
+      "url": "https://davidmozart.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!yOdM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfbbaf85-f437-4b24-a9e7-c1d4cc7ec718_1024x1024.jpeg",
+      "author": "David Mozart",
+      "pub_id": 12874588
+    }
+  ],
+  "paid": [
+    {
+      "rank": 1,
+      "name": "Cassandra Unchained",
+      "subdomain": "michaeljburry",
+      "url": "https://michaeljburry.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!hC-Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0beaefd5-8b46-429b-abff-62473603a0c9_770x770.png",
+      "author": "Michael Burry",
+      "pub_id": 6819723
+    },
+    {
+      "rank": 2,
+      "name": "Citrini Research",
+      "subdomain": "citrini",
+      "url": "https://www.citriniresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!fNVi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe98eec22-b2ef-40af-a4f4-ace1f627fad5_1280x1280.png",
+      "author": "Citrini",
+      "pub_id": 836125
+    },
+    {
+      "rank": 3,
+      "name": "Doomberg",
+      "subdomain": "doomberg",
+      "url": "https://newsletter.doomberg.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!j4YL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3b872b29-0394-495a-b836-ea86ed8a958e_400x400.png",
+      "author": "Doomberg",
+      "pub_id": 343139
+    },
+    {
+      "rank": 4,
+      "name": "TMT Breakout",
+      "subdomain": "tmtbreakout",
+      "url": "https://www.tmtbreakout.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!_Wr5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb0c4c0a-ec9c-40a4-8a89-327874e13c5e_617x617.png",
+      "author": "TMT Breakout",
+      "pub_id": 1899793
+    },
+    {
+      "rank": 5,
+      "name": "The Running Of The Bulltards",
+      "subdomain": "jamesbulltard",
+      "url": "https://www.jamesbulltard.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!L29b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b1e772e-81b4-45df-9499-354db4d0bcc5_1024x1024.png",
+      "author": "James Bulltard",
+      "pub_id": 927800
+    },
+    {
+      "rank": 6,
+      "name": "Capital Wars",
+      "subdomain": "capitalwars",
+      "url": "https://capitalwars.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!CA3T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3076431-47b0-4ab0-bb9f-46ddd48286ba_278x278.png",
+      "author": "Michael Howell",
+      "pub_id": 1632065
+    },
+    {
+      "rank": 7,
+      "name": "FUNDA",
+      "subdomain": "fundaai",
+      "url": "https://fundaai.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Io5O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6aff5125-5b71-482d-85cc-36cf88128a1b_500x500.png",
+      "author": "FUNDA",
+      "pub_id": 3281011
+    },
+    {
+      "rank": 8,
+      "name": "Reminiscences of a Shrub Operator",
+      "subdomain": "shrubbery",
+      "url": "https://www.shrubstack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!9Tpa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ed31810-4eae-42d4-bee0-92fc59ef1116_1280x1280.png",
+      "author": "Le Shrub",
+      "pub_id": 1476543
+    },
+    {
+      "rank": 9,
+      "name": "Compounding Quality ",
+      "subdomain": "qualitycompounding",
+      "url": "https://www.compoundingquality.net",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!tnxd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c351970-8f9e-4a94-bba3-3da852c72bd7_1280x1280.png",
+      "author": "Compounding Quality",
+      "pub_id": 944416
+    },
+    {
+      "rank": 10,
+      "name": "Capital Mischief",
+      "subdomain": "charliepgarcia",
+      "url": "https://charliepgarcia.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!503W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32e28606-1dbb-4439-8e3c-61205758398f_512x512.png",
+      "author": "Charlie Garcia",
+      "pub_id": 6474466
+    },
+    {
+      "rank": 11,
+      "name": "Adam Mancini's S&P 500 (SPX/ES Futures) Trade Companion",
+      "subdomain": "tradecompanion",
+      "url": "https://tradecompanion.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!CQcs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8b003827-c0d7-41e5-9f3c-34abd02bf083_198x198.png",
+      "author": "Adam Mancini",
+      "pub_id": 492935
+    },
+    {
+      "rank": 12,
+      "name": "Brinker Advisor",
+      "subdomain": "brinker",
+      "url": "https://www.brinkeradvisor.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!XtDc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d875ec4-d087-4381-964c-e27a2c770610_331x331.png",
+      "author": "Bob Brinker",
+      "pub_id": 25992
+    },
+    {
+      "rank": 13,
+      "name": "Tic Toc's OrderFlow Newsletter",
+      "subdomain": "tictoctrading",
+      "url": "https://tictoctrading.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!rcmD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd65d985d-b0d1-4d27-98a3-525d8fb5c3f5_1136x852.webp",
+      "author": "Tic Toc Trading",
+      "pub_id": 531461
+    },
+    {
+      "rank": 14,
+      "name": "Bonner Private Research",
+      "subdomain": "bonnerprivateresearch",
+      "url": "https://www.bonnerprivateresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!KvtN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe44b36-32be-4b64-aa94-86cb2fa55841_225x225.png",
+      "author": "Bonner Private Research",
+      "pub_id": 573157
+    },
+    {
+      "rank": 15,
+      "name": "Capital Flows",
+      "subdomain": "capitalflows",
+      "url": "https://www.capitalflowsresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!vifO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeddfb10-4e40-4262-a13b-55403e558f18_1024x1024.png",
+      "author": "Capital Flows",
+      "pub_id": 1323978
+    },
+    {
+      "rank": 16,
+      "name": "MimiVsJames美股即時策略分享 ",
+      "subdomain": "mimivsjames2",
+      "url": "https://mimivsjames2.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!3mAR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa26ff6cd-7b08-406c-8239-d17a0e8dc8be_1125x1125.png",
+      "author": "MimiVsJames",
+      "pub_id": 2679459
+    },
+    {
+      "rank": 17,
+      "name": "PETITION",
+      "subdomain": "petition",
+      "url": "https://www.petition11.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!ABON!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9194a1f1-a58a-410e-adda-f651e8e3c538_826x826.png",
+      "author": "PETITION LLC",
+      "pub_id": 4
+    },
+    {
+      "rank": 18,
+      "name": "Lord Fed's Gazette",
+      "subdomain": "lordfed",
+      "url": "https://www.lordfed.co.uk",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Mf_h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5d03f21-e983-4365-a4a6-897c1db1a044_339x339.png",
+      "author": "Lord Fed",
+      "pub_id": 630791
+    },
+    {
+      "rank": 19,
+      "name": "HFI Research",
+      "subdomain": "hfir",
+      "url": "https://www.hfir.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Ucpd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F12fbcf47-fcef-46ba-b6de-b827d1d73499_771x771.png",
+      "author": "HFI Research",
+      "pub_id": 249102
+    },
+    {
+      "rank": 20,
+      "name": "Doug Casey's Crisis Investing",
+      "subdomain": "dougcasey",
+      "url": "https://www.crisisinvesting.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!cGx5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fda7678cc-d40a-46af-bf4b-307e173f5f63_1280x1280.png",
+      "author": "Matt Smith @ Crisis Investing",
+      "pub_id": 87095
+    },
+    {
+      "rank": 21,
+      "name": "FOMO研究院電子報",
+      "subdomain": "fomosoc",
+      "url": "https://www.fomosoc.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!JSpF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff13fa71-fd4f-4451-9c2a-54b4fb881555_768x768.png",
+      "author": "KP@FOMOSoc",
+      "pub_id": 5208588
+    },
+    {
+      "rank": 22,
+      "name": "The Noble Update",
+      "subdomain": "georgenoble",
+      "url": "https://georgenoble.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!f7Xb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0c7b1b3-6034-4f5f-8ef5-eeaf9bbfbe2a_55x55.png",
+      "author": "George Noble",
+      "pub_id": 2899640
+    },
+    {
+      "rank": 23,
+      "name": "QTR’s Fringe Finance",
+      "subdomain": "quoththeraven",
+      "url": "https://www.qtrsfringefinance.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!TMEq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbaaf451a-c7e9-4e2b-9de6-e99917bcfdf2_330x330.png",
+      "author": "Quoth the Raven",
+      "pub_id": 411546
+    },
+    {
+      "rank": 24,
+      "name": "Farm CPA Report",
+      "subdomain": "farmcpareport",
+      "url": "https://www.farmcpareport.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!FID8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c477e26-6270-4f8a-8ef4-16d92d9af535_500x500.png",
+      "author": "Paul Neiffer",
+      "pub_id": 1306105
+    },
+    {
+      "rank": 25,
+      "name": "PauloMacro’s Substack",
+      "subdomain": "paulomacro",
+      "url": "https://paulomacro.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!JBP0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d846149-3d10-4151-8e40-6f50c055f7b5_400x400.jpeg",
+      "author": "PauloMacro",
+      "pub_id": 2195305
+    },
+    {
+      "rank": 26,
+      "name": "Macro Charts",
+      "subdomain": "macrocharts",
+      "url": "https://www.macrocharts.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!uoAV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F023e929b-4491-4b82-bfea-654cbea48d4a_454x454.png",
+      "author": "Macro Charts",
+      "pub_id": 2363013
+    },
+    {
+      "rank": 27,
+      "name": "Bison Insights",
+      "subdomain": "bisoninvest",
+      "url": "https://www.bisoninsights.info",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!GAfZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd155fe79-c1b3-40fa-9ee5-76af5e08fcd7_332x332.png",
+      "author": "Josh Young",
+      "pub_id": 1245982
+    },
+    {
+      "rank": 28,
+      "name": "JunkBondInvestor",
+      "subdomain": "junkbondinvestor",
+      "url": "https://www.junkbondinvestor.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!8fHR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa128f96b-df31-4fdc-8814-1aecfe180f17_1280x1280.png",
+      "author": "junkbondinvestor",
+      "pub_id": 79892
+    },
+    {
+      "rank": 29,
+      "name": "WHAT ARE WE DOING?  “Contrarians At The Gate”",
+      "subdomain": "whatarewedoingonthedesk",
+      "url": "https://whatarewedoingonthedesk.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!o11l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F212ecdb5-ba42-4d52-affd-f21fc32fcd7d_985x985.png",
+      "author": "Danny, Vinnie and Porter",
+      "pub_id": 5454862
+    },
+    {
+      "rank": 30,
+      "name": "The MacroTourist",
+      "subdomain": "themacrotourist",
+      "url": "https://posts.themacrotourist.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!yx6t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0b7f4f1-4ece-44fb-9134-52d615cb647f_1280x1280.png",
+      "author": "Kevin Muir",
+      "pub_id": 20439
+    },
+    {
+      "rank": 31,
+      "name": "Eliant’s Exploits",
+      "subdomain": "eliantcap",
+      "url": "https://www.eliantcapital.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Dj-0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07d1266c-6c5e-46a2-9264-995cc27878e5_990x990.png",
+      "author": "Eliant",
+      "pub_id": 1485523
+    },
+    {
+      "rank": 32,
+      "name": "Za's Market Terminal",
+      "subdomain": "zastocks",
+      "url": "https://zastocks.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!QXHl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c7014aa-34ac-4ffa-9930-19047a126e2a_640x640.png",
+      "author": "Za",
+      "pub_id": 6459287
+    },
+    {
+      "rank": 33,
+      "name": "GoldFix",
+      "subdomain": "vblgoldfix",
+      "url": "https://vblgoldfix.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!9xt1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4f0405b-1858-408b-a4ed-724ef17c39b5_470x470.png",
+      "author": "VBL",
+      "pub_id": 456345
+    },
+    {
+      "rank": 34,
+      "name": "Dick Capital ",
+      "subdomain": "dickcapital",
+      "url": "https://dickcapital.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!eBVx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75ceb85e-67cf-4a30-b6bf-49c918f6a756_910x910.png",
+      "author": "Dick Capital",
+      "pub_id": 6321441
+    },
+    {
+      "rank": 35,
+      "name": "Rebound Capital",
+      "subdomain": "reboundcapital",
+      "url": "https://reboundcapital.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!qVrL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1417c530-ef64-4609-a383-d017c5182f2b_1024x1024.png",
+      "author": "Rebound Capital",
+      "pub_id": 5244950
+    },
+    {
+      "rank": 36,
+      "name": "大叔美股筆記 Uncle Stock Notes",
+      "subdomain": "unclestocknotes",
+      "url": "https://unclestocknotes.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!3j9e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad7802ad-523b-4ed2-8f0d-0f19df0b9e05_533x533.png",
+      "author": "大叔美股筆記 Uncle Stock Notes",
+      "pub_id": 3501502
+    },
+    {
+      "rank": 37,
+      "name": "Edelbridge Alpha",
+      "subdomain": "edelbridge",
+      "url": "https://edelbridge.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!FD6z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1a56ab1-de66-4644-a457-eaffcf84cf55_1096x1096.png",
+      "author": "Edelbridge Alpha",
+      "pub_id": 8415872
+    },
+    {
+      "rank": 38,
+      "name": "Back of the Napkin Bios",
+      "subdomain": "backofthenapkinbios",
+      "url": "https://www.botn.bio",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!lrQe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81d8644e-e758-47e8-98dd-61cf41a2cb7c_1024x1024.png",
+      "author": "Back of the Napkin Bios",
+      "pub_id": 5136380
+    },
+    {
+      "rank": 39,
+      "name": "Tavi Costa",
+      "subdomain": "tavicosta",
+      "url": "https://tavicosta.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!wKGJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2de26d0-1d1d-46de-bb8a-ec479129201f_352x352.png",
+      "author": "Tavi Costa",
+      "pub_id": 7636229
+    },
+    {
+      "rank": 40,
+      "name": "Campbell Ramble",
+      "subdomain": "campbellramble",
+      "url": "https://www.campbellramble.ai",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!KTpD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfe3791b-6bb6-4230-8940-054d6dd3133f_332x332.png",
+      "author": "Alexander Campbell",
+      "pub_id": 312411
+    },
+    {
+      "rank": 41,
+      "name": "Frank's Substack",
+      "subdomain": "franktrading",
+      "url": "https://franktrading.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!x73d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3bd6bd5-0af3-47ae-aa89-b8166ce7640f_1024x1024.png",
+      "author": "Frank Trading",
+      "pub_id": 6503722
+    },
+    {
+      "rank": 42,
+      "name": "David Cervantes | Pinebrook Capital",
+      "subdomain": "pinebrookcap",
+      "url": "https://www.pinebrookcap.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!GPts!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16b3ed12-8622-4461-a52e-f0b0e6e6ab39_400x400.png",
+      "author": "David Cervantes",
+      "pub_id": 1982668
+    },
+    {
+      "rank": 43,
+      "name": "Pippa's Pen & Podcast",
+      "subdomain": "drpippa",
+      "url": "https://drpippa.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!8Vt5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd211f2b-f8dd-4e3d-aac1-89b6575ee727_256x256.png",
+      "author": "Dr Pippa",
+      "pub_id": 438189
+    },
+    {
+      "rank": 44,
+      "name": "The Signal Investor",
+      "subdomain": "thesignalinvestor",
+      "url": "https://thesignalinvestor.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!4gQ_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb60afdc7-577d-4ab3-adda-29226e72d9f4_1024x1024.png",
+      "author": "The Signal Investor",
+      "pub_id": 2311407
+    },
+    {
+      "rank": 45,
+      "name": "Capitol Account",
+      "subdomain": "capitolaccount",
+      "url": "https://www.capitolaccountdc.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!awnX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8f1f51b5-ec4c-4c90-a1ae-12740e0d6f9f_256x256.png",
+      "author": "Robert Schmidt",
+      "pub_id": 854774
+    },
+    {
+      "rank": 46,
+      "name": "Aurelion Research",
+      "subdomain": "aurelionresearch",
+      "url": "https://read.aurelionresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!pM3J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e7eb235-ed7c-4ae2-ba12-41a2b5aa8d2b_1280x1280.png",
+      "author": "Aurelion Research",
+      "pub_id": 5655476
+    },
+    {
+      "rank": 47,
+      "name": "M. V. Cunha's Substack",
+      "subdomain": "mvcinvesting",
+      "url": "https://mvcinvesting.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!3NTg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfc288ca-6199-4228-b269-0ef1fba70f52_383x383.png",
+      "author": "M. V. Cunha",
+      "pub_id": 2098460
+    },
+    {
+      "rank": 48,
+      "name": "Yes, I give a fig... thoughts on markets from Michael Green",
+      "subdomain": "michaelwgreen",
+      "url": "https://www.yesigiveafig.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!0tkM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F7eef165c-d741-477a-a7f6-9c9996dd4a4a_310x356.jpeg",
+      "author": "Michael W. Green",
+      "pub_id": 1272022
+    },
+    {
+      "rank": 49,
+      "name": "Mispriced Assets",
+      "subdomain": "mispricedassets",
+      "url": "https://mispricedassets.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!16uA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8c0bcf1-b292-43f4-9b39-c927f250081a_1280x1280.png",
+      "author": "Nick Nemeth",
+      "pub_id": 1611532
+    },
+    {
+      "rank": 50,
+      "name": "The Bubble Bubble Report",
+      "subdomain": "thebubblebubble",
+      "url": "https://thebubblebubble.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!arJ-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6c99093-d6b9-4d4b-9ef8-eeefd79314cc_400x400.png",
+      "author": "Jesse Colombo",
+      "pub_id": 2979465
+    },
+    {
+      "rank": 51,
+      "name": "Topdown Charts Professional",
+      "subdomain": "topdownchartspro",
+      "url": "https://www.topdowncharts.pro",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!1kul!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F16de72a1-4e95-4e7c-ab73-08cb35abd9ba_345x345.png",
+      "author": "",
+      "pub_id": 1189639
+    },
+    {
+      "rank": 52,
+      "name": "How They Make Money",
+      "subdomain": "appeconomyinsights",
+      "url": "https://www.appeconomyinsights.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!fwLj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3820405-fa5c-4ac4-883c-cdbfcccad4f9_1280x1280.png",
+      "author": "App Economy Insights",
+      "pub_id": 1147403
+    },
+    {
+      "rank": 53,
+      "name": "Key Context by Tae Kim",
+      "subdomain": "taekim",
+      "url": "https://taekim.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!SsoR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa389eb9a-18bd-4fd1-bf65-7b7fca061c42_671x671.png",
+      "author": "Tae Kim",
+      "pub_id": 12889
+    },
+    {
+      "rank": 54,
+      "name": "Misadventures in Shipping",
+      "subdomain": "edfin",
+      "url": "https://edfin.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!gW0D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faebaf69a-e451-48dc-bc31-6e314b797d62_325x325.png",
+      "author": "Edward Finley—Richardson",
+      "pub_id": 947755
+    },
+    {
+      "rank": 55,
+      "name": "MacleodFinance Substack",
+      "subdomain": "alasdairmacleod",
+      "url": "https://www.macleodfinance.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!4lFE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F802123f3-40e0-459d-81ba-a739e110daaf_512x512.png",
+      "author": "Alasdair Macleod",
+      "pub_id": 2144370
+    },
+    {
+      "rank": 56,
+      "name": "Norseman Market Timing",
+      "subdomain": "norsemanmarkettiming",
+      "url": "https://norsemanmarkettiming.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!FTKu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F802f38a8-3b6b-47e8-ba71-7effe3b204a3_2167x2167.png",
+      "author": "Norseman Market Timing",
+      "pub_id": 5455933
+    },
+    {
+      "rank": 57,
+      "name": "Haymaker",
+      "subdomain": "haymaker",
+      "url": "https://haymaker.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!4x4z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F88a9cc15-a8b8-4a2a-adb7-283ae9d082d3_400x400.png",
+      "author": "Haymaker",
+      "pub_id": 846890
+    },
+    {
+      "rank": 58,
+      "name": "Commodity Context",
+      "subdomain": "commoditycontext",
+      "url": "https://www.commoditycontext.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!AvKG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff73d6079-65c3-4f7b-a8d5-cb2c62cf0bed_1261x1261.png",
+      "author": "Rory Johnston",
+      "pub_id": 387838
+    },
+    {
+      "rank": 59,
+      "name": "TSOH Investment Research",
+      "subdomain": "thescienceofhitting",
+      "url": "https://thescienceofhitting.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!PB6s!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F90c5aebb-7cc1-403c-8f08-caa718cf3c58_559x559.png",
+      "author": "TSOH Investment Research",
+      "pub_id": 297813
+    },
+    {
+      "rank": 60,
+      "name": "Más Allá del PER",
+      "subdomain": "masalladelper",
+      "url": "https://masalladelper.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!g_hj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c413dab-6767-47f3-a858-1f1fc90c5a99_1254x1254.png",
+      "author": "Más Allá del PER",
+      "pub_id": 5695082
+    },
+    {
+      "rank": 61,
+      "name": "Gaetano Research",
+      "subdomain": "gaetanoresearch",
+      "url": "https://gaetanoresearch.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!zHjb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe8722c6-b341-4724-93a9-6c842dbead9f_176x176.png",
+      "author": "Gaetano Research",
+      "pub_id": 6805058
+    },
+    {
+      "rank": 62,
+      "name": "Kakashii's Materials",
+      "subdomain": "kakashiii111",
+      "url": "https://kakashiii111.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!3sm4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd605229b-eb64-4c61-b0a1-f1f0a13c9f8b_400x400.png",
+      "author": "Kakashii",
+      "pub_id": 7844339
+    },
+    {
+      "rank": 63,
+      "name": "Henrik Zeberg",
+      "subdomain": "henrikzeberg",
+      "url": "https://henrikzeberg.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!hCYe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F683e2c13-f71d-4996-89d1-bd1847524536_1224x1224.jpeg",
+      "author": "",
+      "pub_id": 3884317
+    },
+    {
+      "rank": 64,
+      "name": "The Overshoot",
+      "subdomain": "matthewcklein",
+      "url": "https://theovershoot.co",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!5l9_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9cde521c-3077-4af0-8eaa-0550645e0843_1280x1280.png",
+      "author": "Matthew C. Klein",
+      "pub_id": 384640
+    },
+    {
+      "rank": 65,
+      "name": "The Tucker Letter",
+      "subdomain": "thetuckerletter",
+      "url": "https://thetuckerletter.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!ST6f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf6c625b-b3c7-41ad-b92c-2381dc9be506_272x272.png",
+      "author": "E.B. Tucker",
+      "pub_id": 1402115
+    },
+    {
+      "rank": 66,
+      "name": "Adam Taggart's Thoughtful Money®",
+      "subdomain": "adamtaggart",
+      "url": "https://adamtaggart.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!HrbY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7095578d-3832-4765-b502-fa927ad31f00_898x898.png",
+      "author": "Adam Taggart",
+      "pub_id": 1585747
+    },
+    {
+      "rank": 67,
+      "name": "Asymmetrical Bets",
+      "subdomain": "asymmetricalbets",
+      "url": "https://asymmetricalbets.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!shkI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4282a4b-8c87-4e1c-ac6d-8be6c9d18805_1280x1280.png",
+      "author": "Asymmetrical Bets",
+      "pub_id": 8066950
+    },
+    {
+      "rank": 68,
+      "name": "Prinsights with Nomi Prins",
+      "subdomain": "prinsights",
+      "url": "https://prinsights.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!h4OY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a586390-8999-4a48-a2f3-4843a1d37ac2_512x512.png",
+      "author": "Nomi",
+      "pub_id": 2695827
+    },
+    {
+      "rank": 69,
+      "name": "The Flying Frisby",
+      "subdomain": "frisby",
+      "url": "https://www.theflyingfrisby.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!D3PY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbac54bce-7352-4e58-8ed3-5faf39b1110c_1280x1280.png",
+      "author": "Dominic Frisby",
+      "pub_id": 741404
+    },
+    {
+      "rank": 70,
+      "name": "market vibes",
+      "subdomain": "jj745",
+      "url": "https://jj745.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Jfes!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b765cc-4246-4cc3-b920-4bab698e4463_337x337.png",
+      "author": "Alyosha",
+      "pub_id": 592901
+    },
+    {
+      "rank": 71,
+      "name": "rj's trading for dickheads",
+      "subdomain": "robotjames",
+      "url": "https://robotjames.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!72xe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc6f1b70-0145-4e4e-9fe9-d33f65930647_340x340.png",
+      "author": "robot james",
+      "pub_id": 1200696
+    },
+    {
+      "rank": 72,
+      "name": "The Informationist",
+      "subdomain": "jameslavish",
+      "url": "https://www.jameslavish.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!9Hnv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72028ce7-8fbb-4da5-b9dc-a9325cbe1490_500x500.png",
+      "author": "James Lavish, CFA",
+      "pub_id": 437157
+    },
+    {
+      "rank": 73,
+      "name": "Metals and Miners ",
+      "subdomain": "metalsandminers",
+      "url": "https://metalsandminers.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!eSr_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ee4c3d8-317c-4460-92b1-94dc32ee644d_282x282.png",
+      "author": "Metals and Miners",
+      "pub_id": 2175284
+    },
+    {
+      "rank": 74,
+      "name": "In it to Win it",
+      "subdomain": "stevebarton",
+      "url": "https://stevebarton.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!fPIJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a8dfa73-d7af-497b-ad48-2d438fbdd4c6_500x500.png",
+      "author": "Steve Barton",
+      "pub_id": 5720672
+    },
+    {
+      "rank": 75,
+      "name": "Base Hit Investing",
+      "subdomain": "basehitinvesting",
+      "url": "https://basehitinvesting.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!BTmn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32e384d1-f461-46a9-bc6c-384dcca1cdda_3461x3461.jpeg",
+      "author": "John Huber",
+      "pub_id": 949147
+    },
+    {
+      "rank": 76,
+      "name": "PharmD Capital Trading with PharmD_KS",
+      "subdomain": "pharmdks",
+      "url": "https://www.pharmdks.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!sQfc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1dd3ba6-08b4-4f37-8075-9001be465028_1170x1170.png",
+      "author": "PharmD_KS",
+      "pub_id": 1983975
+    },
+    {
+      "rank": 77,
+      "name": "Capital Flows and Asset Markets",
+      "subdomain": "russellgclark",
+      "url": "https://www.russell-clark.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!EhNR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc7243d8-fc93-420b-be6b-9e742487a107_3184x2146.jpeg",
+      "author": "Russell Clark",
+      "pub_id": 553073
+    },
+    {
+      "rank": 78,
+      "name": "SixSigmaResearch",
+      "subdomain": "sixsigmacapital",
+      "url": "https://sixsigmaresearch.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!K-RX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00bb594f-a83b-4225-8f29-96ec7f03e283_213x213.png",
+      "author": "SixSigmaCapital",
+      "pub_id": 5043143
+    },
+    {
+      "rank": 79,
+      "name": "SetStack",
+      "subdomain": "adamset",
+      "url": "https://adamset.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!7riu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70f4753b-bdb7-4391-a037-9835ec525f5e_144x144.png",
+      "author": "Set",
+      "pub_id": 2085877
+    },
+    {
+      "rank": 80,
+      "name": "Gregory’s Newsletter",
+      "subdomain": "gregorymannarino",
+      "url": "https://gregorymannarino.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!nKG1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc8145-a54d-484e-b854-622b43646228_144x144.png",
+      "author": "Gregory Mannarino",
+      "pub_id": 35435
+    },
+    {
+      "rank": 81,
+      "name": "The Value Road",
+      "subdomain": "thevalueroad",
+      "url": "https://thevalueroad.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!E4FJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c8edd82-52fe-4244-9495-2c753819c02b_144x144.png",
+      "author": "The Value Road",
+      "pub_id": 3235635
+    },
+    {
+      "rank": 82,
+      "name": "Volatility Therapy",
+      "subdomain": "volatilitytherapy",
+      "url": "https://volatilitytherapy.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!paK4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41832ecf-2ee8-4326-81c8-f3d9334b53db_1280x1280.png",
+      "author": "Harry Dunn",
+      "pub_id": 4602620
+    },
+    {
+      "rank": 83,
+      "name": "Latticework by MOI Global",
+      "subdomain": "moiglobal",
+      "url": "https://www.latticework.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!TwSt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80462468-0c46-435e-a6de-e12d404745f3_1280x1280.png",
+      "author": "John Mihaljevic",
+      "pub_id": 2973862
+    },
+    {
+      "rank": 84,
+      "name": "TSCS",
+      "subdomain": "tscsw",
+      "url": "https://tscsw.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!ZwCZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9dce2e5-7365-4c71-9e6d-6300298edb2c_1024x1024.png",
+      "author": "Strategist",
+      "pub_id": 2354244
+    },
+    {
+      "rank": 85,
+      "name": "Multibagger Ideas",
+      "subdomain": "multibaggerideas",
+      "url": "https://multibaggerideas.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!4AOh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d8ab6ff-f3a3-4f06-948a-30a5fff2fcd3_512x512.png",
+      "author": "Multibagger Ideas",
+      "pub_id": 3579397
+    },
+    {
+      "rank": 86,
+      "name": "Potential Multibaggers",
+      "subdomain": "multibaggernuggets",
+      "url": "https://www.potentialmultibaggers.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Yf_v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14f031b9-d491-4fb6-a425-3181428ff0d0_920x920.png",
+      "author": "Kris",
+      "pub_id": 1216736
+    },
+    {
+      "rank": 87,
+      "name": "The Unicus Investor",
+      "subdomain": "contrarianunicus",
+      "url": "https://contrarianunicus.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!A_yp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6c62b5b-13bf-42ab-8717-8e7243a06ccf_607x607.png",
+      "author": "Unicus Research",
+      "pub_id": 948977
+    },
+    {
+      "rank": 88,
+      "name": "Me and the Money Printer",
+      "subdomain": "themoneyprinter",
+      "url": "https://themoneyprinter.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!8W15!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f46049d-0561-4491-b90a-16a2c08012c4_1024x1024.png",
+      "author": "Garrett Baldwin",
+      "pub_id": 1634542
+    },
+    {
+      "rank": 89,
+      "name": "Bank of Volatility Substack",
+      "subdomain": "bankofvol",
+      "url": "https://bankofvol.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!OBNC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba8f3af7-97cd-47fc-943d-5b834f336500_400x400.jpeg",
+      "author": "Bank of Volatility",
+      "pub_id": 3734004
+    },
+    {
+      "rank": 90,
+      "name": "Geiger's Capital Gains",
+      "subdomain": "geigercapital",
+      "url": "https://www.geigercap.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!4WZz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde455891-83db-477c-a5e9-94f2cc9f9930_549x549.png",
+      "author": "Geiger Capital",
+      "pub_id": 2620038
+    },
+    {
+      "rank": 91,
+      "name": "Accredited Investor Insights",
+      "subdomain": "accreditedinvestorinsights",
+      "url": "https://www.accreditedinsight.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!HPe9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5acc4e53-0886-44d5-bb17-e2698a690a73_500x500.png",
+      "author": "Accredited Investor Insights",
+      "pub_id": 2356275
+    },
+    {
+      "rank": 92,
+      "name": "ShareIdeas.uk",
+      "subdomain": "paulypilot",
+      "url": "https://paulypilot.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!2Wf-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa38ac5d4-c5c9-46d5-b566-151b7abb8ace_568x568.png",
+      "author": "Small/Mid Caps with Paul Scott",
+      "pub_id": 3010627
+    },
+    {
+      "rank": 93,
+      "name": "Pobre Millennial",
+      "subdomain": "pobremillenial",
+      "url": "https://pobremillenial.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!1_kJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb704727b-9b1d-4ab0-bc2c-c8806ad2e425_336x336.jpeg",
+      "author": "Pobre Millenial",
+      "pub_id": 1426978
+    },
+    {
+      "rank": 94,
+      "name": "Dirtcheapstocks Substack",
+      "subdomain": "dirtcheapstocks",
+      "url": "https://dirtcheapstocks.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!YWDJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a1df6fb-4cea-4438-9455-d7591049aac6_454x454.png",
+      "author": "Dirtcheapstocks",
+      "pub_id": 2329765
+    },
+    {
+      "rank": 95,
+      "name": "Stochastic Volatility Trader - Quant Insights",
+      "subdomain": "stochvoltrader",
+      "url": "https://stochvoltrader.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Stnc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62211ba0-0cc1-4ff3-b0b3-9a0b6a346c2f_897x897.png",
+      "author": "Alma",
+      "pub_id": 2679129
+    },
+    {
+      "rank": 96,
+      "name": "Santiago Capital",
+      "subdomain": "santiagocapital",
+      "url": "https://research.santiagocapital.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!mUpD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb48a25d-26b8-4e17-b6a3-57edfc166048_403x403.png",
+      "author": "Santiago Capital",
+      "pub_id": 3583949
+    },
+    {
+      "rank": 97,
+      "name": "Dividendology",
+      "subdomain": "dividendology",
+      "url": "https://www.dividendology.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!Zmve!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24d67fab-471d-444b-8bb2-692676d3bdd3_256x256.png",
+      "author": "Dividendology",
+      "pub_id": 1386120
+    },
+    {
+      "rank": 98,
+      "name": "Cubic Analytics",
+      "subdomain": "cubicanalytics",
+      "url": "https://cubicanalytics.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!AuA_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3671f21c-2351-469e-8b7a-3a85084f47da_1280x1280.png",
+      "author": "Caleb Franzen",
+      "pub_id": 361882
+    },
+    {
+      "rank": 99,
+      "name": "moontower: a stoner dad explains options trading to his kids",
+      "subdomain": "moontower",
+      "url": "https://moontower.substack.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!pr5D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b63c0b9-2c94-4c3f-b574-07ef0b1f3288_800x800.png",
+      "author": "Kris Abdelmessih",
+      "pub_id": 460544
+    },
+    {
+      "rank": 100,
+      "name": "Polymath Investor",
+      "subdomain": "polymathinvestor",
+      "url": "https://www.polymathinvestor.com",
+      "logo_url": "https://substackcdn.com/image/fetch/$s_!bS8c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc87d8325-ca5f-4821-b59f-9369a5d1ac6e_653x653.png",
+      "author": "Polymath Investor",
+      "pub_id": 2536533
+    }
+  ]
+}
